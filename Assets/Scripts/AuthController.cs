@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class AuthController : MonoBehaviour
 {
@@ -50,5 +51,12 @@ public class AuthController : MonoBehaviour
         onboardingPanel.SetActive(false);
         loginPanel.SetActive(false);
         registerPanel.SetActive(true);
+    }
+    
+    public void LoginSuccess()
+    {
+        Debug.Log("Login berhasil!");
+
+        SceneManager.LoadScene("MainScene");
     }
 }
